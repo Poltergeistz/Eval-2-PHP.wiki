@@ -1,4 +1,4 @@
-# Explications
+# Gamification
 
 Ce que je souhaite réaliser : 
 Quand un utilisateur donne un objet il reçoit 25xp (Il ne suffit pas de poster une annonce sur un objet pour acquerir l'xp, il faut que cet objet soit réelement donné).
